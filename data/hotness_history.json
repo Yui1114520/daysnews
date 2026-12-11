@@ -1,443 +1,5 @@
 [
   {
-    "title": "Dozens killed and thousands displaced as riots sweep Indonesia's Papua region",
-    "raw_scores": {},
-    "final_score": 45.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "As France remembers Trappes victims, far-right attacks on the rise across Europe",
-    "raw_scores": {},
-    "final_score": 45.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Best and worst dressed: Women outshine boys on red carpet of 'Dune: Part Three' premiere",
-    "raw_scores": {},
-    "final_score": 41.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "REPLAY: France honours victims of Trappes attack",
-    "raw_scores": {},
-    "final_score": 45.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "California Attorney general Rob Bonta says death penalty violates state constitution, cites racial bias in sentencing",
-    "raw_scores": {},
-    "final_score": 38.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Electric cars in Germany could lose tax exemption from 2031",
-    "raw_scores": {},
-    "final_score": 41.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "New cultural row between Morocco and Algeria over UNESCO ceramic art listing",
-    "raw_scores": {},
-    "final_score": 42.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "West Bank: Christian village lights Christmas tree in Taybeh days after church arson attack",
-    "raw_scores": {},
-    "final_score": 42.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "West Bank: Christian village lights Christmas tree in Taybeh days after church arson attack",
-    "raw_scores": {},
-    "final_score": 45.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "A history of Hanukkah: All you to know about the Jewish Festival of Lights",
-    "raw_scores": {},
-    "final_score": 41.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Iraq’s prime minister has authority, but he is still searching for control",
-    "raw_scores": {},
-    "final_score": 47.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Tears and cheers after marathon trial that brought Abby Choi’s killers to justice",
-    "raw_scores": {},
-    "final_score": 41.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
-    "raw_scores": {},
-    "final_score": 47.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "In The Gambia, ban on FGM becomes key presidential campaign issue",
-    "raw_scores": {},
-    "final_score": 41.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Russian LNG ban a 'historic moment for Europe', hails political strategist",
-    "raw_scores": {},
-    "final_score": 41.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Film on alleged voter intimidation in Hungary wins Effie",
-    "raw_scores": {},
-    "final_score": 41.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Venezuela: Crowds welcome Edmundo González home after two years in exile",
-    "raw_scores": {},
-    "final_score": 42.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Regions Calling: Russia Jails Bashkortostan Protest ‘Organizers’ for Up to 9.5 Years",
-    "raw_scores": {},
-    "final_score": 42.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Venezuela: Crowds welcome Edmundo González home after two years in exile",
-    "raw_scores": {},
-    "final_score": 45.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Norfolk cottage buyers face losing £60,000 and £145,000 homes to coastal erosion",
-    "raw_scores": {},
-    "final_score": 38.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Gambia presidential candidates wrap up campaigns ahead of election",
-    "raw_scores": {},
-    "final_score": 38.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "UNCHR demands 'sustained investment' to facilitate the return of Syrian refugees home",
-    "raw_scores": {},
-    "final_score": 45.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "CUHK council chief to review degree revocation clause after lawmakers’ concerns",
-    "raw_scores": {},
-    "final_score": 41.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
-    "raw_scores": {},
-    "final_score": 47.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "China pursues ethnic unity despite ‘headwinds’ such as foreign interference: official",
-    "raw_scores": {},
-    "final_score": 40.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Exclusive: EU set to extend visa restrictions on Georgian officials until 2029",
-    "raw_scores": {},
-    "final_score": 45.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "School Closure: Chinese authorities repurpose Tibetan school; founder's whereabouts remain unknown",
-    "raw_scores": {},
-    "final_score": 38.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "5 dead after fire at Russian nuclear arms research centre",
-    "raw_scores": {},
-    "final_score": 41.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Are Nvidia's AI chips still reaching China? What Jensen Huang's admission shows",
-    "raw_scores": {},
-    "final_score": 45.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Hongkongers set to earn cash or e-payments under drink container recycling plan",
-    "raw_scores": {},
-    "final_score": 41.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Chinese late bloomer rises from last in secondary school class to study at top university",
-    "raw_scores": {},
-    "final_score": 45.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Young Africans increasingly keen to study and work in China, report shows",
-    "raw_scores": {},
-    "final_score": 43.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Chinese immigrant left brain dead after teenagers attack him At Brooklyn subway station; both charged - video",
-    "raw_scores": {},
-    "final_score": 38.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "MacKenzie Scott donated $20 million in 2022; a veteran found a home in 2024",
-    "raw_scores": {},
-    "final_score": 38.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Saudi Arabia discovery reveals 125,000-year-old poisoned hunting weapons",
-    "raw_scores": {},
-    "final_score": 38.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Russia Allocates $60M for Crimea Power Grid Amid Rolling Blackouts",
-    "raw_scores": {},
-    "final_score": 42.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Why Trump’s tariff ‘pressure tactic’ offers India slim gains at steep political cost",
-    "raw_scores": {},
-    "final_score": 45.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "South Korea cuts ex-president Yoon’s jail term for drone flights to North",
-    "raw_scores": {},
-    "final_score": 47.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Philippine VP Duterte blasts ‘persecution’ at impeachment trial",
-    "raw_scores": {},
-    "final_score": 47.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-    "raw_scores": {},
-    "final_score": 47.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Victims of French racist shooting outraged that far right planned to attend memorial",
-    "raw_scores": {},
-    "final_score": 41.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Blazers rally from 18 down to beat Jazz in NBA; Heat and Cavaliers also win",
-    "raw_scores": {},
-    "final_score": 47.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
-    "raw_scores": {},
-    "final_score": 47.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Philippine VP Sara Duterte testifies at impeachment trial",
-    "raw_scores": {},
-    "final_score": 47.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "China unveils humanoid war robot ahead of Zhuhai air show",
-    "raw_scores": {},
-    "final_score": 38.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Five dead in serious incident at Russian nuclear centre, officials say",
-    "raw_scores": {},
-    "final_score": 43.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Search continues for missing following migrant boat tragedy in Mauritania",
-    "raw_scores": {},
-    "final_score": 38.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "A Massachusetts conservation group received a Cape Cod salt marsh as a gift in 1986",
-    "raw_scores": {},
-    "final_score": 38.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Archaeologists digging before a housing project in Rzeszów, Poland,found about 100 silver coins",
-    "raw_scores": {},
-    "final_score": 42.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "CLP Power vows to provide enough electricity to fuel AI development, Northern Metropolis",
-    "raw_scores": {},
-    "final_score": 41.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Man rescued from railway tracks seconds before train passes in Vietnam",
-    "raw_scores": {},
-    "final_score": 47.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-    "raw_scores": {},
-    "final_score": 47.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Hong Kong’s largest international school group eyes Northern Metropolis campus",
-    "raw_scores": {},
-    "final_score": 41.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
-    "raw_scores": {},
-    "final_score": 47.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Fort Hood shooter Nidal Hasan files last-ditch appeal as US Army prepares for firing squad execution",
-    "raw_scores": {},
-    "final_score": 41.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "David Beckham backs Mauricio Pochettino to revive Manchester United",
-    "raw_scores": {},
-    "final_score": 47.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Quebec couple evicted from century-old family cottage for rail plans",
-    "raw_scores": {},
-    "final_score": 38.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "US: Humanoid robot dances and takes selfies with New Yorkers",
-    "raw_scores": {},
-    "final_score": 38.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
-    "raw_scores": {},
-    "final_score": 47.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "At Least 5 Killed in Fire at Nuclear Research Facility in Nizhny Novgorod",
-    "raw_scores": {},
-    "final_score": 38.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Argentina: Massive fire and explosions devastate chemical plant in Patagonia",
-    "raw_scores": {},
-    "final_score": 38.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Salvadoran forces in Haiti secure critical infrastructure from gangs",
-    "raw_scores": {},
-    "final_score": 38.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-    "raw_scores": {},
-    "final_score": 42.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-    "raw_scores": {},
-    "final_score": 47.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "PSG travel to Toulouse in pursuit of 10th consecutive Ligue 1 win",
-    "raw_scores": {},
-    "final_score": 41.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Live: Fire at Russian nuclear research centre kills five staff members",
-    "raw_scores": {},
-    "final_score": 41.0,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Gambians vote on Saturday in polls dominated by jobs and migration",
-    "raw_scores": {},
-    "final_score": 38.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
-    "raw_scores": {},
-    "final_score": 47.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
-    "raw_scores": {},
-    "final_score": 47.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.",
-    "raw_scores": {},
-    "final_score": 47.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-    "raw_scores": {},
-    "final_score": 43.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-    "raw_scores": {},
-    "final_score": 43.5,
-    "scored_at": 1796381883.312404
-  },
-  {
-    "title": "Venezuela opposition figure Gonzalez Urrutia returns home from exile",
-    "raw_scores": {},
-    "final_score": 45.0,
-    "scored_at": 1796381883.312404
-  },
-  {
     "title": "Metallica's charitable foundation has distributed more than $29 million in grants",
     "raw_scores": {},
     "final_score": 38.5,
@@ -8218,5 +7780,455 @@
     "raw_scores": {},
     "final_score": 43.5,
     "scored_at": 1796966648.814171
+  },
+  {
+    "title": "Queen Mary Hospital to relocate clinical services to new block after lifts scandal",
+    "raw_scores": {},
+    "final_score": 36.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Remember the empty shelves in pharmacies? Europe wants this never to happen again",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Hong Kong IPOs set to remain steady in 2027 as investors explore beyond AI sector: UBS",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "250 vials of suspected unregistered drugs seized in latest beauty parlour raid",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Hong Kong taps London bullion standards as gold hub ambitions gather pace",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Four killed after car explodes in Kyiv city centre, authorities say",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+    "raw_scores": {},
+    "final_score": 47.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Sections of huge medieval church are unearthed in Sudan",
+    "raw_scores": {},
+    "final_score": 47.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "France’s government survives first no-confidence vote",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "World’s longest flight and the busiest routes: Air travel in 2026 in numbers",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Europe has a quantum advantage. Now it must turn it into global leadership.",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Why more Chinese firms are trimming Singapore plans – but staying put",
+    "raw_scores": {},
+    "final_score": 45.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
+    "raw_scores": {},
+    "final_score": 47.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Quote of the day by Leonardo DiCaprio: \"Don't be discouraged… You have to commit your life to it, almost, and never…\"",
+    "raw_scores": {},
+    "final_score": 38.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "🔴 French PM survives no-confidence motions over social security budget plans",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Punch, the Lonely Monkey Who Won Global Fame, Has Died",
+    "raw_scores": {},
+    "final_score": 43.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Latest news bulletin | December 11th, 2026 – Midday",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Zhuhai air show: CASIC offers full coastal defence package – from space to missiles",
+    "raw_scores": {},
+    "final_score": 45.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Car explosion kills 4 in central Kyiv",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Putin Congratulates New Israeli PM Eisenkot After Netanyahu’s Ouster",
+    "raw_scores": {},
+    "final_score": 42.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Two Australian teenagers spend two hours stranded on pontoon as shark circles them",
+    "raw_scores": {},
+    "final_score": 42.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Police raided 77-year-old's Denver home using Apple Find My app; jury awards her $601,000",
+    "raw_scores": {},
+    "final_score": 38.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Invasive 'Queen Rangita' crab recorded for first time in the Aegean Sea. But is it a threat?",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "China’s Great Wall sinking due to coal mining, creating unstable pockets, satellite data shows",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Tiny 270 million year old reptile skull challenges theories of hearing evolution",
+    "raw_scores": {},
+    "final_score": 38.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?",
+    "raw_scores": {},
+    "final_score": 43.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Angola’s ruling MPLA picks Manuel Homem for 2027 presidential race",
+    "raw_scores": {},
+    "final_score": 42.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Consumers have the feeling that 'prices are becoming to expensive', expert says",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Mbappé breaks Messi's Champions League scoring record",
+    "raw_scores": {},
+    "final_score": 38.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "‘They are not your doctor’ – GP warns against relying on AI for medical advice",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Top materials chemist Dai Liming joins elite university in China from Australia",
+    "raw_scores": {},
+    "final_score": 45.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "In Gaza, I dream of tomatoes and baby clothes",
+    "raw_scores": {},
+    "final_score": 47.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Russian strikes kill at least 15, target key infrastructure across Ukraine",
+    "raw_scores": {},
+    "final_score": 47.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Von der Leyen and Costa to meet Xi in Miami amid trade tensions between Brussels and Beijing",
+    "raw_scores": {},
+    "final_score": 45.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Reframing Morocco: Fatna’s Story",
+    "raw_scores": {},
+    "final_score": 47.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu",
+    "raw_scores": {},
+    "final_score": 43.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Jazz’s Keyonte George sinks Lakers in final second thriller – NBA roundup",
+    "raw_scores": {},
+    "final_score": 47.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Hacker claims to have breached immigration systems in six countries",
+    "raw_scores": {},
+    "final_score": 45.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Huge medieval church unearthed in Sudan after centuries",
+    "raw_scores": {},
+    "final_score": 45.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "French PM likely to survive confidence votes, then ram budget through parliament",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "French PM Lecornu set to survive no-confidence votes with far right support",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "The Trump Ally Who Helped Bring MAGA to Latin America",
+    "raw_scores": {},
+    "final_score": 43.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Bye Bye Bibi: Gadi Eisenkot becomes Israel's new prime minister",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
+    "raw_scores": {},
+    "final_score": 47.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+    "raw_scores": {},
+    "final_score": 47.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Moscow Police Detain Soviet Dissident Podrabinek After Political Prisoner Gathering",
+    "raw_scores": {},
+    "final_score": 38.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Indian who moved to US in 1991, worked at gas station, now donates $10 million",
+    "raw_scores": {},
+    "final_score": 42.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Irish mother reunites with sons after 56 months and 10 trips to Egypt to bring them home",
+    "raw_scores": {},
+    "final_score": 38.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Venice's iconic canals are getting a new cleaner: a compact solar-powered boat that collects floating rubbish, working 20 hours straight",
+    "raw_scores": {},
+    "final_score": 38.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Why do we remember some ordinary moments but forget others? Scientists explain",
+    "raw_scores": {},
+    "final_score": 38.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "South Africa commemorates 30th anniversary of democratic Constitution",
+    "raw_scores": {},
+    "final_score": 42.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Lula’s re-election formally certified ahead of January inauguration",
+    "raw_scores": {},
+    "final_score": 38.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Infantino’s presidency rival Tashima says FIFA faces ‘final crossroads’",
+    "raw_scores": {},
+    "final_score": 47.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Trump invites new Israeli PM Gadi Eisenkot to White House after first call",
+    "raw_scores": {},
+    "final_score": 42.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Israel: Hundreds rally against potential Eisenkot-led Israeli government",
+    "raw_scores": {},
+    "final_score": 38.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Israel’s next government will look nothing like Netanyahu’s",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Russian Attacks Kill At Least 6 Across Ukraine",
+    "raw_scores": {},
+    "final_score": 42.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
+    "raw_scores": {},
+    "final_score": 47.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Fury vs Joshua: Unhyped and years late, but ‘huge’ fight is finally here",
+    "raw_scores": {},
+    "final_score": 47.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Gadi Eisenkot becomes Israel’s prime minister after narrow confidence vote",
+    "raw_scores": {},
+    "final_score": 42.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Eritrea condemns UK visa ban, rejects forced repatriations",
+    "raw_scores": {},
+    "final_score": 42.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Quote of the day by Barack Obama: \"Any fool can have a child. That doesn't make you a father. It's the courage to…\"",
+    "raw_scores": {},
+    "final_score": 38.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Taliban ban on Afghan women polio vaccine workers poses ‘serious’ health risk",
+    "raw_scores": {},
+    "final_score": 45.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "French clubs enjoy an unbeaten night in Europe",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Norway: Hundreds march by torchlight to honour Nobel laureate Navi Pillay",
+    "raw_scores": {},
+    "final_score": 42.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
+    "raw_scores": {},
+    "final_score": 45.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
+    "raw_scores": {},
+    "final_score": 43.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Escaped Indian tiger beats drones, elephants, tranquiliser to become internet sensation",
+    "raw_scores": {},
+    "final_score": 41.0,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Fresh earthquake sends residents into the streets of Venezuela's capital",
+    "raw_scores": {},
+    "final_score": 38.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Israel: Champagne, dancing and flares as Tel Aviv celebrates Netanyahu's exit",
+    "raw_scores": {},
+    "final_score": 38.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
+    "raw_scores": {},
+    "final_score": 47.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
+    "raw_scores": {},
+    "final_score": 43.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
+    "raw_scores": {},
+    "final_score": 43.5,
+    "scored_at": 1796988453.721872
+  },
+  {
+    "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+    "raw_scores": {},
+    "final_score": 47.5,
+    "scored_at": 1796988453.721872
   }
 ]
